@@ -1,6 +1,9 @@
 # PDFMind-chatbot
 PDFMind is a chatbot that reads and understands PDF documents using a local large language model (LLM) combined with Retrieval-Augmented Generation (RAG). Users can upload PDF files and ask questions, receiving answers based on the document content.
 
+# How RAG work
+<img width="1188" height="423" alt="image" src="https://github.com/user-attachments/assets/8cd15404-991c-4dd6-a37b-a9c9a450013f" />
+
 ## Features
 
 - Extracts and processes content from PDF files in the `data/` folder
